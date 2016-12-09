@@ -13,5 +13,5 @@ Additional Features:
 * Digital Inputs
 
 There are two footprints of client node- the Nano and the Micro. The initial configuration of these uses the default
-8Mhz internal clock this will be bumped up to an external 12Mhz crystal to get some extra processing power.
+8Mhz internal clock- this will be bumped up to an external 12Mhz crystal to get some extra processing power.
 
