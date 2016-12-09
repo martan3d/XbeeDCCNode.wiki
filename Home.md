@@ -4,8 +4,14 @@ Each Client node has these minimum features:
 * Control 4 servos or ESCs
 * Relay output
 * DCC output
-* PWM motor control output
 * 300 ft (100 meter) wireless range
 
-There are two footprints of client node- the Nano and the Micro.
+Additional Features:
+* Analog Inputs
+* COM - Full Duplex Serial I/O
+* Digital Outputs
+* Digital Inputs
+
+There are two footprints of client node- the Nano and the Micro. The initial configuration of these uses the default
+8Mhz internal clock this will be bumped up to an external 12Mhz crystal to get some extra processing power.
 
